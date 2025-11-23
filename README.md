@@ -1,5 +1,4 @@
-# service_management
-# 🔧 Service Tracking System – React + PHP
+# service Tracking System – React + PHP
 
 Aplicación web para la **gestión de servicios de reparación de dispositivos electrónicos**.  
 Incluye módulos para administrar clientes, dispositivos, órdenes de servicio, sucursales y diagnósticos técnicos.
@@ -7,7 +6,6 @@ Incluye módulos para administrar clientes, dispositivos, órdenes de servicio, 
 - Frontend: **React + TailwindCSS**
 - Backend: **PHP MVC + MySQL**
 
----
 
 ## Características principales
 
@@ -19,7 +17,6 @@ Incluye módulos para administrar clientes, dispositivos, órdenes de servicio, 
 - Gestión de **sucursales** y **usuarios internos**
 - Interfaz moderna y responsiva con **React + TailwindCSS**
 
----
 
 ## Arquitectura del proyecto
 
